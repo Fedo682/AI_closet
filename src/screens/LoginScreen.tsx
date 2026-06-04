@@ -23,7 +23,7 @@ export default function LoginScreen() {
     setLoading(true);
     setError('');
     const { error: authError } = isSignUp
-      ? await supabase.auth.signUp({ email, password })
+      ? await supabase.auth.signUp({ email, password, options: { emailRedirectTo: 'closetai://' } })
       : await supabase.auth.signInWithPassword({ email, password });
     if (authError) setError(authError.message);
     setLoading(false);

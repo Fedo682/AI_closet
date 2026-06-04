@@ -3,6 +3,7 @@
     "name": "closetAI_closet",
     "slug": "closetAI_closet",
     "version": "1.0.0",
+    "scheme": "closetai",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
